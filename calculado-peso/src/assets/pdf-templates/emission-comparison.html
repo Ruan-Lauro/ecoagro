@@ -1,215 +1,189 @@
-<main class="flex flex-col bg-[#EFEFEF] pt-[2%] pb-[2%] mainFirst" >
-    <header class="w-[95%] self-center mt-3 gap-3 pt-10 bg-white flex flex-col rounded-tl-[20px] rounded-tr-[20px]" >
-        <div class="w-[95%] md:w-[80%] flex items-center justify-between self-center h-15 mb-10" >
-            <img src="/assets/img/kbr.png" alt="logo" class="w-[264px] h-[60px] mt-1" />
-            <div class="flex items-center gap-5" >
-                <img src="/assets/img/folha.png" alt="folha" class="w-[60px] h-[40px] mt-1" />
-                <h2 class="uppercase font-bold text-green tracking-widest text-[25px]" >Eco calculator</h2>
-            </div>      
-        </div>
-        <div class="flex bg-green items-center justify-center gap-5 py-6" >
-            <h1 class="uppercase font-semibold text-white text-3xl" >Comparação de emissão</h1>
-        </div>
-    </header>
-
-    <main class="self-center flex flex-col w-full lg:w-[95%] mainSecond" >
-        <section class="flex flex-col items-center justify-center w-full bg-white pt-10 pb-20 rounded-bl-[20px] rounded-br-[20px] sectionFirst" >
-            <div class="flex flex-col w-full lg:w-[900px] pt-20 DivOne-sectionFirst" >
-                <div class="flex items-center w-full justify-center lg:gap-[5%] mt-10 max-lg:flex-col max-lg:gap-[50px] max-sm:gap-[70px] DivOne-DivOne-sectionFirst" >
-                    <div class="relative w-[336px] DivOne-DivOne-DivOne-sectionFirst" >       
-                        <div class="flex items-center justify-center w-full h-[73px] bg-[#93B396] rounded-tl-[10px] rounded-tr-[10px]" >
-                            <div class="mt-[-70px] flex items-center justify-center w-[100px] h-[100px] border-white border-4 rounded-full bg-[#93B396] DivOne-DivOne-DivOne-DivOne-sectionFirst" >
-                                <img src="/assets/img/truck-2.png" alt="At work" class="w-[70px] h-[67px]" />
-                            </div>
-                        </div>
-                        <div class="flex items-center justify-center w-full h-[73px] bg-[#F5F5F5]" >
-                            <p>Rodoviário</p>
-                        </div>
-                        <div class="flex items-center justify-center w-full h-[73px] bg-[#EDEDED] rounded-bl-[10px] rounded-br-[10px]" >
-                            <p class="text-[18px]" >{{total_rodoviario}} Ton</p>
-                        </div>
-                    </div>
-                    
-                    <img src="/assets/img/x.png" alt="At work" class="w-[102px] h-[102px]" />
-
-                    <div class="relative w-[336px]" >   
-                        
-                        <div class="flex items-center justify-center w-full h-[73px] bg-[#93B396] rounded-tl-[10px] rounded-tr-[10px]" >
-                            <div class=" mt-[-70px] flex items-center gap-1" >
-                                <div class="flex items-center justify-center w-[70px] h-[70px] border-white border-4 rounded-full bg-[#93B396]" >
-                                    <img src="/assets/img/truck-2.png" alt="At work" class="w-[45px] h-[45px]" />
-                                </div>
-                            
-                                <div class="flex items-center justify-center w-[100px] h-[100px] border-white border-4 rounded-full bg-[#93B396]" >
-                                    <img src="/assets/img/barge.png" alt="At work" class="w-[83px] h-[83px]" />
-                                </div>
-
-                                <div class="flex items-center justify-center w-[70px] h-[70px] border-white border-4 rounded-full bg-[#93B396]" >
-                                    <img src="/assets/img/truck-2.png" alt="At work" class="w-[45px] h-[45px]" />
-                                </div>
-                            </div>
-                        </div>
-                        <div class="flex items-center justify-center w-full h-[73px] bg-[#F5F5F5]" >
-                            <p>Marítimo</p>
-                        </div>
-                        <div class="flex items-center justify-center w-full h-[73px] bg-[#EDEDED] rounded-bl-[10px] rounded-br-[10px]" >
-                            <p class="text-[18px]" >{{total_mercosul}} Ton</p>
-                        </div>
-                    </div>
+<div class="page">
+    <div class="card">
+        <header class="header">
+            <div class="header-top">
+                <img src="/assets/img/kbr.png" alt="KBR TEC" class="logo" />
+                <div class="brand">
+                    <img src="/assets/img/folha.png" alt="" class="brand-icon" />
+                    <span>Eco calculator</span>
                 </div>
             </div>
-            <div class="flex items-center lg:justify-between w-full lg:w-[900px] self-center border-b-4 border-[#F0EFEF] pb-8 max-lg:flex-col mt-10" >
-                <p class="sm:text-[20px] w-[80%] lg:w-[64%] max-lg:mb-10" >O transporte da sua carga de <span class="font-bold text-[#F4B300]" >{{quantidade}} {{carregamento}}</span> pelos serviços da <span class="font-bold text-[#F4B300]" >CMA CGM</span> Será responsável pela economia de:</p>
-                <div class="flex flex-col items-center gap-5 lg:mr-10" >
-                    <div class="flex bg-[#93B396] w-[100px] h-[100px] rounded-full items-center justify-center border-8 border-[#EFEFEF]" >
-                        <img src="/assets/img/co.png" alt="At work" class="w-[62px] h-[62px]" />
+            <div class="title-bar">Comparação de emissão</div>
+        </header>
 
+        <section class="comparison">
+            <div class="mode">
+                <div class="mode-top">
+                    <div class="bubble bubble-lg">
+                        <img src="/assets/img/truck-2.png" alt="" style="width: 70px; height: 67px" />
                     </div>
-                    <p class="text-[20px]" ><span class="font-bold text-[#F4B300]" >{{economia}}</span> toneladas de <span class="font-bold text-[#F4B300]" >CO2</span></p>
                 </div>
+                <div class="mode-name">Rodoviário</div>
+                <div class="mode-value">{{total_rodoviario}} Ton</div>
             </div>
-            <div class="mt-10 flex flex-col lg:w-[900px] self-center" >
-                <h2 class="relative flex flex-col items-center justify-center text-[25px] after:content-['.'] after:text-white after:border-b-4 after:border-b-[#FFBB00] after:h-[20px] after:w-[92px] uppercase font-bold" >Isso é equivalente a:</h2>
 
-                <div class="grid sm:grid-cols-2 self-center mt-30 gap-y-20 gap-x-5" >
-                    <div class="w-[277px] h-[134px] bg-[#F0EFEF] rounded-[20px] flex flex-col items-center justify-center" >
-                        <div class="flex bg-[#A6CD8C] w-[80px] h-[80px] rounded-full items-center justify-center mt-[-70px] mb-[10px]" >
-                            <img src="/assets/img/tree.png" alt="At work" class="w-[44px] h-[44px]" />
+            <img src="/assets/img/x.png" alt="" class="versus" />
+
+            <div class="mode">
+                <div class="mode-top">
+                    <div class="bubbles">
+                        <div class="bubble bubble-sm">
+                            <img src="/assets/img/truck-2.png" alt="" style="width: 45px; height: 45px" />
                         </div>
-                        <p class="text-center w-[152px]" ><span class="font-bold text-[#F4B300]" >{{arvores}} árvores</span> <br> plantadas</p>
-                    </div>
-                    <div class="w-[277px] h-[134px] bg-[#F0EFEF] rounded-[20px] flex flex-col items-center justify-center" >
-                        <div class="flex bg-[#9EB4D2] w-[80px] h-[80px] rounded-full items-center justify-center mt-[-70px] mb-[10px]" >
-                            <img src="/assets/img/glacier.png" alt="At work" class="w-[48px] h-[48px]" />
+                        <div class="bubble bubble-lg">
+                            <img src="/assets/img/barge.png" alt="" style="width: 80px; height: 80px" />
                         </div>
-                        <p class="text-center w-[262px]" ><span class="font-bold text-[#F4B300]" >{{gelo}} m² de gelo</span> marinho Ártico que deixará de derreter</p>
-                    </div>
-                    <div class="w-[277px] h-[134px] bg-[#F0EFEF] rounded-[20px] flex flex-col items-center justify-center" >
-                        <div class="flex bg-[#E4BB77] w-[80px] h-[80px] rounded-full items-center justify-center mt-[-70px] mb-[10px]" >
-                            <img src="/assets/img/truck.png" alt="At work" class="w-[58px] h-[58px]" />
+                        <div class="bubble bubble-sm">
+                            <img src="/assets/img/truck-2.png" alt="" style="width: 45px; height: 45px" />
                         </div>
-                        <p class="text-center w-[175px]" ><span class="font-bold text-[#F4B300]" >{{caminhoes}} caminhão</span> que deixará de circular nas vias</p>
                     </div>
-                    <div class="w-[277px] h-[134px] bg-[#F0EFEF] rounded-[20px] flex flex-col items-center justify-center" >
-                        <div class="flex bg-[#7F8486] w-[80px] h-[80px] rounded-full items-center justify-center mt-[-70px] mb-[10px]" >
-                            <img src="/assets/img/pe.png" alt="At work" class="w-[67px] h-[48px]" />
-                        </div>
-                        <p class="text-center w-[156px]" ><span class="font-bold text-[#F4B300]" >{{credito_carbono}} créditos</span> de <br> carbono</p>
-                    </div>
-                    
                 </div>
-                
+                <div class="mode-name">Marítimo</div>
+                <div class="mode-value">{{total_mercosul}} Ton</div>
             </div>
         </section>
-        <section class="flex flex-col items-center justify-center w-full bg-white pb-20 rounded-[20px] mt-[780px]" >
-           
-            <div class="flex w-full h-[238px] bg-[url('/assets/img/nav.png')] bg-cover bg-center rounded-tl-[20px] rounded-tr-[20px] items-center justify-center gap-6">
-                <div class="w-[264px] h-[64px]">
-                    <img src="/assets/img/kbr2.png" alt="logo" class="w-full h-full" />
-                </div>
-                <h2 class="flex flex-col font-bold text-[25px] text-white items-center justify-center border-b-4 border-[#FFBB00] mb-1 pb-4">
-                    ROTA:
-                </h2>
-                <p class="font-bold text-white w-[100px]">{{transit_time}}</p>
-            </div>
 
-            <div class=" w-[580px] mt-20" >
-                <div class="bg-[#F2FAF3] items-center justify-center gap-10 h-[107px] rounded-tr-[10px] rounded-tl-[10px] flex" >
-                    <div class="flex flex-col items-center text-[13px]" >
-                        <div class="bg-[#7F8486] w-[55px] h-[55px] rounded-full flex items-center justify-center mb-3 ml-[0.5px]" >
-                            <img src="/assets/img/home-2.png" alt="logo" class="w-[30px] h-[30px] " />
-                        </div>
-                        <p class="w-[140px] text-center" >{{origem}}</p>
-                    </div>
-                    <div class="flex flex-col items-center text-[13px] mt-[-50px]" >
-                        <div class="bg-[#93B396] w-[105px] h-[105px] border-white border-[5px] rounded-[100%] flex items-center justify-center mb-3" >
-                            <img src="/assets/img/truck-2.png" alt="logo" class="w-[67px] h-[67px] " />
-                        </div>
-                        <img src="/assets/img/seta.png" alt="logo" class="w-[70px] h-[25px] " />
-                        
-                    </div>
-                    <div class="flex flex-col items-center text-[13px]" >
-                        <div class="bg-[#93B396] w-[55px] h-[55px] rounded-full flex items-center justify-center mb-3" >
-                            <img src="/assets/img/nav-2.png" alt="logo" class="w-[30px] h-[30px] " />
-                        </div>
-                        <p class="w-[140px] text-center" >{{porto_origem}}</p>
-                    </div>
+        <section class="savings">
+            <p class="savings-text">
+                O transporte da sua carga de
+                <strong>{{quantidade}} {{carregamento}}</strong>
+                pelos serviços da <strong>CMA CGM</strong> será responsável pela economia de:
+            </p>
+            <div class="savings-value">
+                <div class="co2-badge">
+                    <img src="/assets/img/co.png" alt="" />
                 </div>
-                <div class="bg-[#013906] flex items-center justify-center h-[73px]" ><p class="uppercase text-white" >Transporte Porta-a-Porto </p></div>
-                <div class="bg-[#F5F4F4] flex items-center justify-center h-[73px] rounded-br-[10px] relative" >
-                    <p>{{rel_porta_porto}} ton</p>
-                    <div class="absolute right-[100%] h-full w-[61px] bg-[#C9DACB] flex items-center justify-center rounded-bl-[10px] rounded-tl-[10px]" >
-                        <img src="/assets/img/co2.png" alt="logo" class="w-[40px] h-[40px] " />
-                    </div>
-                </div>
+                <p><strong>{{economia}}</strong> toneladas de <strong>CO2</strong></p>
             </div>
-            <div class=" w-[580px] mt-20" >
-                <div class="bg-[#F2FAF3] items-center justify-center gap-10 h-[107px] rounded-tr-[10px] rounded-tl-[10px] flex" >
-                    <div class="flex flex-col items-center text-[13px]" >
-                        <div class="bg-[#93B396] w-[55px] h-[55px] rounded-full flex items-center justify-center mb-3" >
-                             <img src="/assets/img/nav-2.png" alt="logo" class="w-[30px] h-[30px] " />
-                        </div>
-                        <p class="w-[140px] text-center" >{{porto_origem}}</p>
+        </section>
+
+        <section class="equivalents">
+            <h2 class="section-title">Isso é equivalente a:</h2>
+
+            <div class="equivalents-grid">
+                <div class="equivalent">
+                    <div class="equivalent-icon" style="background: #A6CD8C">
+                        <img src="/assets/img/tree.png" alt="" style="width: 44px; height: 44px" />
                     </div>
-                    <div class="flex flex-col items-center text-[13px] mt-[-50px]" >
-                        <div class="bg-[#93B396] w-[105px] h-[105px] border-white border-[5px] rounded-[100%] flex items-center justify-center mb-3" >
-                            <img src="/assets/img/barge.png" alt="logo" class="w-[80px] h-[80px] " />
-                        </div>
-                         <img src="/assets/img/seta.png" alt="logo" class="w-[70px] h-[25px] " />
-                        
-                    </div>
-                    <div class="flex flex-col items-center text-[13px]" >
-                        <div class="bg-[#93B396] w-[55px] h-[55px] rounded-full flex items-center justify-center mb-3" >
-                             <img src="/assets/img/nav-2.png" alt="logo" class="w-[30px] h-[30px] " />
-                        </div>
-                        <p class="w-[140px] text-center" >{{porto_destino}}</p>
-                    </div>
+                    <p><strong>{{arvores}} árvores</strong><br />plantadas</p>
                 </div>
-                <div class="bg-[#013906] flex items-center justify-center h-[73px]" >
-                    <p class=" w-[50%] h-full flex items-center justify-center text-white border-r-1 border-r-white" >Atividade Portuária </p>
-                    <p class=" w-[50%] h-full flex items-center justify-center text-white" >Cabotagem</p>
+                <div class="equivalent">
+                    <div class="equivalent-icon" style="background: #9EB4D2">
+                        <img src="/assets/img/glacier.png" alt="" style="width: 48px; height: 48px" />
+                    </div>
+                    <p><strong>{{gelo}} m² de gelo</strong> marinho Ártico que deixará de derreter</p>
                 </div>
-                <div class="bg-[#F5F4F4] flex items-center justify-center h-[73px] rounded-br-[10px] relative" >
-                    <p class=" w-[50%] h-full flex items-center justify-center border-r-1 border-r-white" >{{rel_ativ_porto}} ton</p>
-                    <p class=" w-[50%] h-full flex items-center justify-center" >{{rel_cabotagem}} ton</p>
-                    <div class="absolute right-[100%] h-full w-[82px] bg-[#C9DACB] flex items-center justify-center rounded-bl-[10px] rounded-tl-[10px]" >
-                        <img src="/assets/img/co2.png" alt="logo" class="w-[55px] h-[55px] " />
+                <div class="equivalent">
+                    <div class="equivalent-icon" style="background: #E4BB77">
+                        <img src="/assets/img/truck.png" alt="" style="width: 58px; height: 58px" />
                     </div>
+                    <p><strong>{{caminhoes}} caminhão</strong> que deixará de circular nas vias</p>
                 </div>
-            </div>
-            <div class=" w-[580px] mt-20" >
-                <div class="bg-[#F2FAF3] items-center justify-center gap-10 h-[107px] rounded-tr-[10px] rounded-tl-[10px] flex" >
-                    <div class="flex flex-col items-center text-[13px]" >
-                        <div class="bg-[#93B396] w-[55px] h-[55px] rounded-full flex items-center justify-center mb-3" >
-                            <img src="/assets/img/nav-2.png" alt="logo" class="w-[30px] h-[30px] " />
-                        </div>
-                        <p class="w-[140px] text-center" >{{porto_destino}}</p>
+                <div class="equivalent">
+                    <div class="equivalent-icon" style="background: #7F8486">
+                        <img src="/assets/img/pe.png" alt="" style="width: 67px; height: 48px" />
                     </div>
-                    <div class="flex flex-col items-center text-[13px] mt-[-50px]" >
-                        <div class="bg-[#93B396] w-[105px] h-[105px] border-white border-[5px] rounded-[100%] flex items-center justify-center mb-3" >
-                            <img src="/assets/img/truck-2.png" alt="logo" class="w-[67px] h-[67px] " />
-                        </div>
-                        <img src="/assets/img/seta.png" alt="logo" class="w-[70px] h-[25px] " />
-                        
-                    </div>
-                    <div class="flex flex-col items-center text-[13px]" >
-                        <div class="bg-[#7F8486] w-[55px] h-[55px] rounded-full flex items-center justify-center mb-3 ml-[0.5px]" >
-                            <img src="/assets/img/home-2.png" alt="logo" class="w-[30px] h-[30px] " />
-                        </div>
-                        <p class="w-[140px] text-center" >{{destino}}</p>
-                    </div>
-                </div>
-                <div class="bg-[#013906] flex items-center justify-center h-[73px]" >
-                    <p class=" w-full h-full flex items-center justify-center text-white " >Transporte Porto-a-Porta </p>
-                </div>
-                <div class="bg-[#F5F4F4] flex items-center justify-center h-[73px] rounded-br-[10px] relative" >
-                    <p class=" w-full h-full flex items-center justify-center " >{{rel_porto_porta}} ton</p>
-                    <div class="absolute right-[100%] h-full w-[82px] bg-[#C9DACB] flex items-center justify-center rounded-bl-[10px] rounded-tl-[10px]" >
-                         <img src="/assets/img/co2.png" alt="logo" class="w-[55px] h-[55px] " />
-                    </div>
+                    <p><strong>{{credito_carbono}} créditos</strong> de<br />carbono</p>
                 </div>
             </div>
         </section>
-    </main>
-</main>
+    </div>
+</div>
 
+<div class="page">
+    <div class="card">
+        <div class="route-banner">
+            <img src="/assets/img/kbr2.png" alt="KBR TEC" class="route-logo" />
+            <span class="route-label">Rota:</span>
+            <span class="route-name">{{transit_time}}</span>
+        </div>
+
+        <div class="leg">
+            <div class="leg-points">
+                <div class="point">
+                    <div class="point-icon" style="background: #7F8486">
+                        <img src="/assets/img/home-2.png" alt="" />
+                    </div>
+                    <p>{{origem}}</p>
+                </div>
+                <div class="leg-vehicle">
+                    <div class="bubble bubble-lg">
+                        <img src="/assets/img/truck-2.png" alt="" style="width: 67px; height: 67px" />
+                    </div>
+                    <img src="/assets/img/seta.png" alt="" class="arrow" />
+                </div>
+                <div class="point">
+                    <div class="point-icon">
+                        <img src="/assets/img/nav-2.png" alt="" />
+                    </div>
+                    <p>{{porto_origem}}</p>
+                </div>
+            </div>
+            <div class="leg-row leg-title"><span>Transporte porta-a-porto</span></div>
+            <div class="leg-row leg-values">
+                <div class="leg-co2"><img src="/assets/img/co2.png" alt="CO2" /></div>
+                <span>{{rel_porta_porto}} ton</span>
+            </div>
+        </div>
+
+        <div class="leg">
+            <div class="leg-points">
+                <div class="point">
+                    <div class="point-icon">
+                        <img src="/assets/img/nav-2.png" alt="" />
+                    </div>
+                    <p>{{porto_origem}}</p>
+                </div>
+                <div class="leg-vehicle">
+                    <div class="bubble bubble-lg">
+                        <img src="/assets/img/barge.png" alt="" style="width: 80px; height: 80px" />
+                    </div>
+                    <img src="/assets/img/seta.png" alt="" class="arrow" />
+                </div>
+                <div class="point">
+                    <div class="point-icon">
+                        <img src="/assets/img/nav-2.png" alt="" />
+                    </div>
+                    <p>{{porto_destino}}</p>
+                </div>
+            </div>
+            <div class="leg-row leg-title">
+                <span>Atividade portuária</span>
+                <span>Cabotagem</span>
+            </div>
+            <div class="leg-row leg-values">
+                <div class="leg-co2"><img src="/assets/img/co2.png" alt="CO2" /></div>
+                <span>{{rel_ativ_porto}} ton</span>
+                <span>{{rel_cabotagem}} ton</span>
+            </div>
+        </div>
+
+        <div class="leg">
+            <div class="leg-points">
+                <div class="point">
+                    <div class="point-icon">
+                        <img src="/assets/img/nav-2.png" alt="" />
+                    </div>
+                    <p>{{porto_destino}}</p>
+                </div>
+                <div class="leg-vehicle">
+                    <div class="bubble bubble-lg">
+                        <img src="/assets/img/truck-2.png" alt="" style="width: 67px; height: 67px" />
+                    </div>
+                    <img src="/assets/img/seta.png" alt="" class="arrow" />
+                </div>
+                <div class="point">
+                    <div class="point-icon" style="background: #7F8486">
+                        <img src="/assets/img/home-2.png" alt="" />
+                    </div>
+                    <p>{{destino}}</p>
+                </div>
+            </div>
+            <div class="leg-row leg-title"><span>Transporte porto-a-porta</span></div>
+            <div class="leg-row leg-values">
+                <div class="leg-co2"><img src="/assets/img/co2.png" alt="CO2" /></div>
+                <span>{{rel_porto_porta}} ton</span>
+            </div>
+        </div>
+    </div>
+</div>
