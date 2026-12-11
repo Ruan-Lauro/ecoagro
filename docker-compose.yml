@@ -4,6 +4,8 @@ services:
   api:
     build: ./TodoApi
     container_name: api
+    env_file:
+      - ./TodoApi/.env
     environment:
       - ASPNETCORE_ENVIRONMENT=Production
       - ASPNETCORE_URLS=http://+:8080

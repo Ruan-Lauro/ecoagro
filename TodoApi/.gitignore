@@ -6,3 +6,6 @@ obj/
 .vs/
 *.user
 *.suo
+
+# Variáveis de ambiente locais (contêm segredos)
+.env

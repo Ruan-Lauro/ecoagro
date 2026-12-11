@@ -1,5 +1,8 @@
 using Microsoft.EntityFrameworkCore;
 
+// Carrega variáveis do arquivo .env (se existir) para o ambiente do processo
+DotNetEnv.Env.TraversePath().Load();
+
 var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllers();

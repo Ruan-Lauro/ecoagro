@@ -8,12 +8,19 @@ public class Co2Service
     private readonly Co2DataService _co2DataService;
     private readonly ILogger<Co2Controller> _logger;
     private readonly HttpClient _httpClient;
+    private readonly string _googleMapsApiKey;
 
-    public Co2Service(Co2DataService co2DataService, ILogger<Co2Controller> logger)
+    public Co2Service(Co2DataService co2DataService, ILogger<Co2Controller> logger, IConfiguration configuration)
     {
         _co2DataService = co2DataService;
         _logger = logger;
         _httpClient = new HttpClient();
+        _googleMapsApiKey = configuration["GOOGLE_MAPS_API_KEY"] ?? string.Empty;
+
+        if (string.IsNullOrWhiteSpace(_googleMapsApiKey))
+        {
+            _logger.LogWarning("GOOGLE_MAPS_API_KEY não configurada: o cálculo de distâncias vai falhar. Defina-a no arquivo TodoApi/.env ou como variável de ambiente.");
+        }
     }
 
     public List<MunicipioDto> GetMunicipiosCidadeEstado()
@@ -91,7 +98,7 @@ public class Co2Service
     {
         try
         {
-            string apiKey = "AIzaSyAuTVBt_737piBIr4ThhDvf7Cn1EWkT0o8";
+            string apiKey = _googleMapsApiKey;
             
             origins = NormalizarCoordenadas(origins);
             destinations = NormalizarCoordenadas(destinations);
